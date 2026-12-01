@@ -4,15 +4,15 @@
     "slug": "the-timber-thread",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./src/assest/logo.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#183d33",
-        "foregroundImage": "./src/assest/logo.png"
+        "backgroundColor": "#223c33",
+        "foregroundImage": "./assets/android-icon-foreground.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.timberthread.mobileapp"
@@ -26,13 +26,28 @@
       "expo-font",
       "expo-sharing",
       "expo-asset",
-      "@react-native-community/datetimepicker"
+      "@react-native-community/datetimepicker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#223c33"
+        }
+      ]
     ],
     "scheme": "mobile-app",
-    "splash": {
-      "image": "./src/assest/logo.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#183d33"
-    }
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6214fc6e-4a63-453f-a704-9b74fc75d0c2"
+      }
+    },
+    "owner": "heyygagan"
   }
 }
