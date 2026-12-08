@@ -289,9 +289,9 @@ function MaterialCardView({
           {(
             [
               { v: 'kg' as Unit, label: 'Kilogram (kg)' },
-              { v: 'ml' as Unit, label: 'Millilitre (ml)' },
+              { v: 'rf' as Unit, label: 'Running Foot(rf)' },
               { v: 'pcs' as Unit, label: 'Pieces (pcs)' },
-              { v: 'none' as Unit, label: 'No unit' },
+              { v: 'in' as Unit, label: 'Inch (in)' },
             ]
           ).map((opt) => {
             const active = material.unit === opt.v;
